@@ -1,0 +1,21 @@
+
+- Grundidee bissel wie loopo cup
+- man kann ganz einfach im browser ein spiel starten maximal 4 teilnehmer
+- dann wird ein code verschickt mit dem die teilnehmen joinen können
+- beim connect, kann man einen charakter auswählen 
+- es gibt die Möglichkeit zusagen ob es power ups gibt oder nicht, beim login läuft ein zufallsgenerator, wenn der user klickt bekommt er genau das eine power up, was er im spiel zünden kann
+- nutzer muss gewicht / alter angeben, optional , 
+- es soll verschiedene strecken geben, ein einfacher carrera kurzs, etwas mit einem bergt drin, dann ggf. hinterndniss, wie schlamm, oder keine asphalt strecken, wo der charakter langsamer wird und sich sowas wie watt/kg auswirkt usw. 
+- die charaktere sind fahrradfahrer (spaßmäßig könnte man sich dann auch andere lustige sachen überlegen, einen dino, oder auto)
+- fackt ist, die geschwindigkeit des charakter wird durch rollentrainer angetrieben, deshalb 
+- es muss sich etwas überelegt werden, wie man auch ein etwas ausgegelichenes verhältnis dann schafft
+- das spiel soll pixelart grafik sein, der spaß / witz im vodergrund
+- die strecken ansicht 2d, der kurz soll vollstädnig zu sehen sein das man auch sieht wo die anderen auf der strecke sind
+- coole arcade sounds verwenden
+- coole animation der gegener, wenn pulls hochgeht, oder leistung, so schwitzende männel
+- ftp tests, mit cool motivations sprüchen 
+- streckeneditor (sich einfach hindernisse überlegen)
+ - vielleich geht auch so ein pricing modell wie bei arcade spielen (insert a coin, 10cent, oder 50cent), man kann guthaben buchen und dann runterspielen
+
+- Kann der Zwiftcontroller angesteuert werden? - dann ggf. ein modus einbauen, bei dem auch der avatar gesteuert werden kann, bspw. um powerups zusammeln, die auftauen, oder den gegner so attackieren (boxen), ete
+- 

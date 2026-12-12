@@ -1,0 +1,59 @@
+{
+  "exporter": "Project Exporter for ChatGPT",
+  "exporter_version": "1.0.0",
+  "project": "Escape Room",
+  "export_format": "markdown",
+  "project_id": "g-p-6b0c8c98121481919fa90d60ffa4a321",
+  "exported_at": "2026-12-12T08:41:19.971Z",
+  "selected_count": 5,
+  "exported_count": 5,
+  "failed_count": 0,
+  "conversations": [
+    {
+      "conversation_id": "6b0c71e0-00d8-83ed-868c-4fabb3679da1",
+      "title": "Escape Room planen",
+      "filename": "001-2026-11-29-Escape Room planen.md",
+      "format": "markdown",
+      "status": "exported",
+      "created_at": "2026-11-29T18:41:37.107Z",
+      "updated_at": "2026-12-04T18:18:51.528Z"
+    },
+    {
+      "conversation_id": "6b130412-7098-83eb-93ac-319171d6ddcc",
+      "title": "Rätsel schrittweise erstellen",
+      "filename": "002-2026-12-04-Rätsel schrittweise erstellen.md",
+      "format": "markdown",
+      "status": "exported",
+      "created_at": "2026-12-04T18:18:59.308Z",
+      "updated_at": "2026-12-11T14:04:24.326Z"
+    },
+    {
+      "conversation_id": "6b1c4b91-efc8-83eb-9075-411797be056a",
+      "title": "Escape Room benennen",
+      "filename": "003-2026-12-11-Escape Room benennen.md",
+      "format": "markdown",
+      "status": "exported",
+      "created_at": "2026-12-11T19:14:26.547Z",
+      "updated_at": "2026-12-11T20:06:56.830Z"
+    },
+    {
+      "conversation_id": "6b1c4be8-e5bc-83eb-9004-99efa7d47655",
+      "title": "Intro-Video gestalten",
+      "filename": "004-2026-12-11-Intro-Video gestalten.md",
+      "format": "markdown",
+      "status": "exported",
+      "created_at": "2026-12-11T19:15:53.885Z",
+      "updated_at": "2026-12-11T20:36:27.354Z"
+    },
+    {
+      "conversation_id": "6b1d0671-1fa0-83eb-b2d1-6d2cc0f5d145",
+      "title": "Projekt exportieren",
+      "filename": "005-2026-12-12-Projekt exportieren.md",
+      "format": "markdown",
+      "status": "exported",
+      "created_at": "2026-12-12T08:31:47.469Z",
+      "updated_at": "2026-12-12T08:38:17.164Z"
+    }
+  ],
+  "failures": []
+}
